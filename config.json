@@ -1,0 +1,11 @@
+{
+  "folder_path": "C:\\Users\\anave\\OneDrive\\Documentos\\GitHub\\cooling-rate-ajverdugo\\IN625 Cooling F1",
+  "delimiter": ",",
+  "seconds_to_load": 125,
+  "frame_step": 5,
+  "display_mode": "video",
+  "colormap": "inferno",
+  "temp_min": null,
+  "temp_max": null,
+  "physical_height_mm": 28.0
+}

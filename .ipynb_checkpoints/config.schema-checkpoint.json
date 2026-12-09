@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Thermal Cooling Analysis Config",
+  "type": "object",
+  "properties": {
+    "folder_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "delimiter": {
+      "type": "string",
+      "minLength": 1
+    },
+    "seconds_to_load": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "frame_step": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "display_mode": {
+      "type": "string",
+      "enum": [
+        "video",
+        "picture"
+      ]
+    },
+    "colormap": {
+      "type": "string"
+    },
+    "temp_min": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "temp_max": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "physical_height_mm": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "exclusiveMinimum": 0
+    }
+  },
+  "required": [
+    "folder_path",
+    "frame_step",
+    "display_mode"
+  ],
+  "additionalProperties": false
+}
